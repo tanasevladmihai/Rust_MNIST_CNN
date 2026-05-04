@@ -1,0 +1,11 @@
+[package]
+name = "Rust_MNIST_CNN"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ndarray = "0.17"
+clap = { version = "4.6.1", features = ["derive"] }
+serde = { version = "1.0.228", features = ["derive"] }
+rand = "0.10.1"
+
